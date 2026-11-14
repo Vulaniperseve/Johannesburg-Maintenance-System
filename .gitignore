@@ -1,0 +1,8 @@
+# Local settings with real passwords (copy config.example.php)
+config.php
+
+# Temporary helper files
+_*.php
+*.log
+.DS_Store
+Thumbs.db
